@@ -1,0 +1,151 @@
+name: Tag compatibility report
+description: Report a model-specific PrecIR result from an ESL you are authorized to test.
+title: "[Compatibility]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping document model-specific compatibility. Submit one exact tag model or hardware revision per report. A result for one label must not be generalized to a whole product family.
+
+        **Only test electronic shelf labels that you own or have explicit permission to operate. Do not test labels installed in stores or other managed environments without authorization.** Do not publish a complete unique barcode, serial number, store name, or other private information.
+
+  - type: checkboxes
+    id: authorization
+    attributes:
+      label: Authorization
+      options:
+        - label: I own this ESL or have explicit permission from its owner to operate and test it.
+          required: true
+
+  - type: input
+    id: manufacturer
+    attributes:
+      label: Manufacturer
+      description: The manufacturer printed on the label or enclosure.
+      placeholder: Pricer
+    validations:
+      required: true
+
+  - type: input
+    id: exact-model
+    attributes:
+      label: Exact model
+      description: Include the full model name, part number, and hardware revision when available.
+      placeholder: SmartTAG HD Large Red; part/revision if known
+    validations:
+      required: true
+
+  - type: input
+    id: barcode-format
+    attributes:
+      label: Barcode format
+      description: Give the prefix, character count, and symbology if known. Redact the unique value.
+      placeholder: 17 characters, starts with N, Code 128 (do not post the complete barcode)
+    validations:
+      required: true
+
+  - type: input
+    id: display-dimensions
+    attributes:
+      label: Display dimensions
+      description: Enter the native pixel dimensions, not the physical size.
+      placeholder: 296 x 128
+    validations:
+      required: true
+
+  - type: input
+    id: color-plane-type
+    attributes:
+      label: Color or plane type
+      description: Record the advertised colors and the plane setting used by PrecIR.
+      placeholder: Black/white/red; two planes
+    validations:
+      required: true
+
+  - type: input
+    id: firmware
+    attributes:
+      label: Flipper firmware name and version
+      description: Include the firmware family, release, and API version if shown.
+      placeholder: Momentum mntm-012, API 87.1
+    validations:
+      required: true
+
+  - type: input
+    id: precir-version
+    attributes:
+      label: PrecIR version
+      placeholder: 2.1.1
+    validations:
+      required: true
+
+  - type: dropdown
+    id: protocol
+    attributes:
+      label: Protocol
+      description: Which PrecIR protocol setting was used?
+      options:
+        - PP4
+        - PP16
+        - Both tested
+        - Unknown
+    validations:
+      required: true
+
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: Record every tested page if reporting more than one attempt.
+      placeholder: 0
+    validations:
+      required: true
+
+  - type: input
+    id: calibration-selection
+    attributes:
+      label: Calibration selection
+      description: Give the Test Clear selection number and its displayed settings.
+      placeholder: Selection 1 — 296x128, two planes, PP4, page 0
+    validations:
+      required: true
+
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      description: Choose the closest observed result; explain repeatability below.
+      options:
+        - Successful and repeatable
+        - Successful but intermittent
+        - Partial or incorrect update
+        - Label reacted but did not complete
+        - No visible response
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Photo or video (optional)
+      description: Link to authentic media of hardware you are authorized to test. Redact barcodes, serials, store details, people, and private information.
+      placeholder: Link and a short description of what the media shows
+    validations:
+      required: false
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional notes
+      description: Include repeat count, aiming distance, ambient light, battery condition, BMP format, observed refresh behavior, and any other relevant details.
+      placeholder: The result worked on 3/3 attempts from approximately 5 cm in a dim room...
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: accuracy
+    attributes:
+      label: Reporting accuracy
+      options:
+        - label: This report describes what I observed on this exact model and does not claim compatibility for other models.
+          required: true

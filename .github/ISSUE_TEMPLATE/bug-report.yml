@@ -1,0 +1,109 @@
+name: Bug report
+description: Report a reproducible PrecIR application problem.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please search existing issues before filing a duplicate. PrecIR cannot confirm that an ESL received a transmission, so include exact settings and observed behavior when a tag is involved.
+
+        **Only test electronic shelf labels that you own or have explicit permission to operate. Do not test labels installed in stores or other managed environments without authorization.** Redact complete barcodes, serial numbers, store details, and private information from logs and media.
+
+  - type: checkboxes
+    id: authorization
+    attributes:
+      label: Responsible testing
+      options:
+        - label: If this report involves an ESL, I own it or have explicit permission from its owner to operate and test it.
+          required: true
+
+  - type: input
+    id: firmware
+    attributes:
+      label: Flipper firmware name and version
+      description: Include firmware family, release, and API version if shown.
+      placeholder: Momentum mntm-012, API 87.1
+    validations:
+      required: true
+
+  - type: input
+    id: precir-version
+    attributes:
+      label: PrecIR version
+      placeholder: 2.1.1
+    validations:
+      required: true
+
+  - type: textarea
+    id: installation-method
+    attributes:
+      label: Installation method
+      description: Explain where the FAP came from, how it was copied, and its installed path. Include a checksum if available.
+      placeholder: Downloaded the release FAP and copied it with qFlipper to /ext/apps/Infrared/precir.fap
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps-to-reproduce
+    attributes:
+      label: Steps to reproduce
+      description: List the smallest reliable sequence, including PrecIR settings and input-file details when relevant.
+      placeholder: |
+        1. Open PrecIR...
+        2. Select...
+        3. Observe...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behavior
+    attributes:
+      label: Expected behavior
+      placeholder: What did you expect PrecIR itself to do?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual-behavior
+    attributes:
+      label: Actual behavior
+      placeholder: What happened instead? Include exact on-screen error text.
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs-screenshots
+    attributes:
+      label: Logs or screenshots
+      description: Paste relevant logs or attach screenshots. Remove complete barcodes, serials, store details, people, and private information.
+    validations:
+      required: false
+
+  - type: input
+    id: tag-model
+    attributes:
+      label: Tag model (if relevant)
+      description: Give the exact manufacturer, model, part number, and hardware revision. Leave blank for bugs unrelated to a physical tag.
+      placeholder: Pricer SmartTAG HD Large Red; part/revision if known
+    validations:
+      required: false
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional context
+      description: Add display dimensions, plane/color mode, PP4/PP16, page, calibration selection, BMP properties, repeatability, and battery/aiming details when relevant.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Confirmations
+      options:
+        - label: I searched existing issues and did not find this problem already reported.
+          required: true
+        - label: I have removed complete ESL barcodes and other private information from this report.
+          required: true

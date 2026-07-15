@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "application": "PrecIR",
+  "application_version": "2.1.1",
+  "source_commit": "e584de8c16c28bb36a8e3d4bd1cc6d1f10f99f1a",
+  "application_source_sha256": "908474a841464e11c1aea8e138b2079bb521fcb8f34d12a9a34f95fbe5a2c50c",
+  "application_source_digest_algorithm": "sha256-framed-path-and-content-canonical-lf-v1",
+  "application_source_files": 24,
+  "verified_on": "2026-07-14",
+  "artifacts": [
+    {
+      "file": "precir-v2.1.1-momentum-mntm-012-api87.1.fap",
+      "firmware": "Momentum",
+      "firmware_version": "mntm-012",
+      "hardware_target": 7,
+      "api": "87.1",
+      "size_bytes": 44320,
+      "sha256": "48ed5ce3b3e64e6e6da06fda37c6cb65b971a0eb2bef08f90dd86aa1f11e884a",
+      "build_passed": true,
+      "appcheck_passed": true,
+      "lint_passed": true,
+      "clean_rebuild_matched_tracked_fap": true
+    },
+    {
+      "file": "precir-v2.1.1-official-1.4.3-api87.1.fap",
+      "firmware": "Official Flipper firmware",
+      "firmware_version": "1.4.3",
+      "firmware_channel": "release",
+      "hardware_target": 7,
+      "api": "87.1",
+      "size_bytes": 44320,
+      "sha256": "bd6ca6800caf9b7d1fae0c3ff9bfe7f8b8bda6887db289c84c7bb572eb8152f9",
+      "ufbt_version": "0.2.6",
+      "sdk_sha256": "2e89e70c6b5770440cbf02f2ca01a2f8804e05ddb77f66afdd23ed2584740c7f",
+      "build_host": "GitHub-hosted Ubuntu runner",
+      "build_run": "https://github.com/m133113/PrecIR/actions/runs/29386161229",
+      "build_passed": true,
+      "appcheck_passed": true,
+      "lint_passed": true
+    }
+  ],
+  "host_tests": {
+    "python_reference_tests": 7,
+    "python_reference_tests_passed": true,
+    "c11_protocol_test_passed": true,
+    "c11_image_test_passed": true,
+    "c11_profile_test_passed": true,
+    "c11_warning_flags": "-Wall -Wextra -Werror"
+  },
+  "notes": [
+    "Build/API checks do not establish physical compatibility with every ESL.",
+    "SDK and build metadata may produce different FAP bytes from unchanged application source.",
+    "The source reconstruction is functional and reviewable, not a byte-for-byte recreation of the lost source tree."
+  ]
+}

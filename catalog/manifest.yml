@@ -1,0 +1,20 @@
+# BLOCKED: replace this value with the final 40-character source commit SHA.
+# The final commit must contain the catalog text and authentic qFlipper screenshot.
+sourcecode:
+  type: git
+  location:
+    origin: https://github.com/m133113/PrecIR.git
+    commit_sha: REPLACE_WITH_FINAL_40_CHARACTER_COMMIT_SHA
+    subdir: precir
+
+short_description: Pricer ESL communicator using the built-in IR LED
+# BLOCKED REVIEW DECISION: the written manifest specification says major.minor.
+# This skeleton keeps the source/release version 2.1.1 because the current
+# validator and existing catalog entries accept some three-component versions.
+version: "2.1.1"
+description: "@README.md"
+changelog: "@changelog.md"
+
+# BLOCKED: replace this path only after capturing an unmodified qFlipper screenshot.
+screenshots:
+  - screenshots/REPLACE_WITH_AUTHENTIC_QFLIPPER_SCREENSHOT.png
