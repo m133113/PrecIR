@@ -2,6 +2,8 @@
 
 Contributions that improve compatibility, safety, tests, or documentation are welcome. Test only on electronic shelf labels you own or are authorized to modify.
 
+For model-specific results, read [`TAG_COMPATIBILITY.md`](TAG_COMPATIBILITY.md) and open the tag compatibility issue form. Do not publish a full unique barcode, store information, or other identifying data.
+
 ## Development setup
 
 1. Fork the repository and create a focused branch.

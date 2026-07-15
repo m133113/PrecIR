@@ -53,7 +53,7 @@ The completed PrecIR 2.1 FAP survived, but its matching C source tree did not. V
 
 ## Verification
 
-The reconstructed application is compiled with the Momentum `mntm-012` SDK and passes the FAP API checker for target 7 / API 87.1. Host tests cover:
+The reconstructed application is compiled with the Momentum `mntm-012` SDK and passes the FAP API checker for target 7 / API 87.1. A separate unchanged-source build and lint also pass with the official Flipper `1.4.3` stable SDK at target 7 / API 87.1; the two firmware builds are packaged and checksummed separately. Host tests cover:
 
 - Barcode validation and PLID conversion.
 - CRC and documented protocol frames.

@@ -14,6 +14,16 @@ This is a source-reconstructed patch release of the previously distributed 2.1 M
 - 24-bit and 32-bit uncompressed BMP payload helpers.
 - Exact active-configuration and frame-progress display.
 - Portable profile-format and white-payload tests.
+- Publication-ready installation, compatibility, troubleshooting, provenance, and responsible-use documentation.
+- Separate checksum-pinned Momentum mntm-012 and official Flipper 1.4.3 release assets.
+- Compatibility and bug-report issue forms, official Apps Catalog preparation, and launch drafts.
+- CI coverage for the current official release SDK, uFBT lint, release checksums, and publication metadata.
+
+### Verified compatibility
+
+- Clean build, APPCHK target 7/API 87.1, and uFBT lint with Momentum mntm-012.
+- Clean build, APPCHK target 7/API 87.1, and uFBT lint with official Flipper 1.4.3 stable.
+- The unchanged source also builds and lints with official Flipper 1.4.2-rc; that RC is older than stable 1.4.3 and is not packaged.
 
 ### Reliability
 
