@@ -87,12 +87,6 @@ jobs:
         working-directory: precir
         run: ufbt lint
 
-      - name: Compare release-relevant FAP sections
-        run: >-
-          python tools_python/verify_publication.py --compare-faps
-          precir/dist/precir.fap
-          release/precir-v2.1.1-official-1.4.3-api87.1.fap
-
       - name: Record CI artifact checksum
         run: |
           test -s precir/dist/precir.fap
@@ -108,3 +102,9 @@ jobs:
             official-build-SHA256SUMS.txt
           if-no-files-found: error
           retention-days: 14
+
+      - name: Compare release-relevant FAP sections
+        run: >-
+          python tools_python/verify_publication.py --compare-faps
+          precir/dist/precir.fap
+          release/precir-v2.1.1-official-1.4.3-api87.1.fap
