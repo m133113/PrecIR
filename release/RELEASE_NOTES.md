@@ -86,5 +86,5 @@ Released under GPL-3.0. See `LICENSE`, `RECONSTRUCTION.md`, and `CHANGELOG.md` i
 
 ```text
 48ed5ce3b3e64e6e6da06fda37c6cb65b971a0eb2bef08f90dd86aa1f11e884a  precir-v2.1.1-momentum-mntm-012-api87.1.fap
-ef32cfaa5a11f75056e8186a2f949e5ef3bdd4a00e79b5dce4758a28088dda6f  precir-v2.1.1-official-1.4.3-api87.1.fap
+bd6ca6800caf9b7d1fae0c3ff9bfe7f8b8bda6887db289c84c7bb572eb8152f9  precir-v2.1.1-official-1.4.3-api87.1.fap
 ```

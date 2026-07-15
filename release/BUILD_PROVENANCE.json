@@ -29,9 +29,11 @@
       "hardware_target": 7,
       "api": "87.1",
       "size_bytes": 44320,
-      "sha256": "ef32cfaa5a11f75056e8186a2f949e5ef3bdd4a00e79b5dce4758a28088dda6f",
+      "sha256": "bd6ca6800caf9b7d1fae0c3ff9bfe7f8b8bda6887db289c84c7bb572eb8152f9",
       "ufbt_version": "0.2.6",
       "sdk_sha256": "2e89e70c6b5770440cbf02f2ca01a2f8804e05ddb77f66afdd23ed2584740c7f",
+      "build_host": "GitHub-hosted Ubuntu runner",
+      "build_run": "https://github.com/m133113/PrecIR/actions/runs/29386161229",
       "build_passed": true,
       "appcheck_passed": true,
       "lint_passed": true
